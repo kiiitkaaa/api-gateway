@@ -6,4 +6,4 @@ downstream:
   order:
     url: ${ORDER_SERVICE_URL_DOCKER:http://order-service:8082}
   payment:
-    url: ${PAYMENT_SERVICE_URL_DOCKER:http://order-service:8083}
+    url: ${PAYMENT_SERVICE_URL_DOCKER:http://payment-service:8083}
